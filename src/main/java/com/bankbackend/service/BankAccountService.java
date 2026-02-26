@@ -15,22 +15,22 @@ public class BankAccountService {
     @Autowired
     private BankAccountRepository repo;
 
-    // ✅ Create Account
+    // Create Account
     public BankAccount createAccount(BankAccount account) {
         return repo.save(account);
     }
 
-    // ✅ Get All Accounts (NEW METHOD)
+    // Get All Accounts
     public List<BankAccount> getAllAccounts() {
         return repo.findAll();
     }
 
-    // ✅ Get Account By ID
+    // Get Account By ID
     public Optional<BankAccount> getAccount(Long id) {
         return repo.findById(id);
     }
 
-    // ✅ Deposit
+    // Deposit
     public BankAccount deposit(Long id, double amount) {
 
         if (amount <= 0) {
@@ -45,7 +45,7 @@ public class BankAccountService {
         return repo.save(account);
     }
 
-    // ✅ Withdraw
+    // Withdraw
     public BankAccount withdraw(Long id, double amount) {
 
         if (amount <= 0) {

@@ -17,7 +17,7 @@ public class BankAccount {
     private double balance;
     private String address;   
 
-    // Default constructor (VERY IMPORTANT)
+    // Default constructor
     public BankAccount() {
     }
 
@@ -58,7 +58,7 @@ public class BankAccount {
         this.balance = balance;
     }
 
-    // ✅ Address Getter & Setter
+    // Address Getter & Setter
     public String getAddress() {
         return address;
     }
